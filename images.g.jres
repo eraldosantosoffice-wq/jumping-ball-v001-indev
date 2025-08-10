@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAD//wAAAAAA/yIi/wAAAPAiIiIRDwAALyIiIhLxAPAiIiIiIhEP8CIiIiIiIg8vIiIiIiIi8i8iIiIiIiLyLy0iIiIiIvIv3SIiIiIi8vDdLSIiIiIP8NLdIiIiIg8AL90tIiLyAADw0i0iIg8AAAD/IiL/AAAAAAD//wAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Ball"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAA//////////B3d3d3d3d3f3f3d3d3d3d/d19/d3d3d39393d3d393f3d3d3f39Xd/d3d3d3d/d393d3d3d3d3f3d3d3d3d3d/d3d3d3d3d393d/d3d3d3f313X393d3d/3Xf3d3d3d3/XfXd3d3d38Hd3d3d3d3cA/////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "PlasticCactus"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
